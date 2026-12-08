@@ -581,7 +581,7 @@ Se denomina centro de transacción al proceso desde el que parten los posibles 
 
 A continuación se muestra un gráfico explicativo de dicha estrategia de diseño:
 
-![Estrategia de Diseño usando Análisis de Transacción][../images/estrategia-disenio-2.png]
+![Estrategia de Diseño usando Análisis de Transacción](../images/estrategia-disenio-2.png)
 
 ##### Evaluación del diseño {.unnumbered .unlisted}
 
